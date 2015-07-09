@@ -1,0 +1,26 @@
+Welcome to the TravelGuide wiki!
+
+##Objective:
+TravelGuide is a platform to help tourists avoid the problem of paying for unreasonably expensive guide tours by connecting them with locals who can  provide comprehensive tours around city’s biggest attractions in the tourist’s preferred language of communication.
+ 
+## Audience: 
+This is where you explain what kind of people your app is targeting. What age range, interests, background, etc... characterize the users you expect? How much time and disposable income does this audience have? In what circumstances during the day will they use your app?
+
+<b>Targeted Audience</b><br>
+The app targets young travellers or tourists from middle-class who prefer not to spend exorbitant amount on guided-tours and instead plan to venture out on their own, just to realize that they do not know enough about the new city to explore all the attractions and mix in with the local culture.TravelGuide fills in the gap by providing affordable tours with locals who have been a part of the city's culture for a long time. These guides will know all the details about the city's most enjoyable destinations and can connect you with other people which will give you a better experience of the culture in there.
+Moreover, this app would also allow people travelling alone to have a buddy who can guide them at every step and warn them of areas to stay away from in the new city. Its like meeting a new buddy anywhere in the world at the tap of a button. 
+
+<b>Time and Disposable Income</b><br>
+Also planning to have a Mandarin translation of the app to cater to the Chinese middle class tourists who make up the third largest market in overseas tourism, with a total of $73 billion spend on travelling abroad. (_According to the Economist, Sept 1st, 2012_)
+The purchasing power—disposable income minus savings—of China’s middle class is also growing. In 2006, around 39 percent of urban households were middle class (see Figure 2). By 2016, that percentage will likely rise to 60 percent. At present, the middle class accounts for 27 percent of China’s total urban disposable income. By 2015, that percentage is expected to rise to more than 40 percent (see Figure 3). Considering its swelling numbers, purchasing power, and trajectory, China’s middle class presents marketing opportunities that companies cannot afford to miss. _(China business review, 2009)_
+(Still researching the capital that comes in targeting college students)
+
+##Experience:
+
+##Technical:
+### External Services
+### Screens
+### View/View Controllers/Classes
+### Data Models
+
+##MVP Milestones:
