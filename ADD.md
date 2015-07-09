@@ -15,6 +15,8 @@ Also planning to have a Mandarin translation of the app to cater to the Chinese 
 The purchasing power—disposable income minus savings—of China’s middle class is also growing. In 2006, around 39 percent of urban households were middle class (see Figure 2). By 2016, that percentage will likely rise to 60 percent. At present, the middle class accounts for 27 percent of China’s total urban disposable income. By 2015, that percentage is expected to rise to more than 40 percent (see Figure 3). Considering its swelling numbers, purchasing power, and trajectory, China’s middle class presents marketing opportunities that companies cannot afford to miss. _(China business review, 2009)_
 (Still researching the capital that comes in targeting college students)
 
+Monitor Group found three distinct segments of Chinese tourists: business, leisure, and backpacking travelers. Business travelers have fairly stable travel schedules throughout the year. They are reimbursed for some expenses and tend to spend more than leisure travelers. Leisure travelers enjoy sightseeing and recreational activities and tend to be more cost-conscious and self-organized. Chinese backpackers are willing to spend more and care most about uniqueness and experience. They want more personalized services, such as global positioning systems and specially trained tour guides. Unlike US backpackers, they have money and time and backpack mainly to be fashionable and gain new experiences.
+
 ##Experience:
 
 ##Technical:
