@@ -6,7 +6,6 @@ Welcome to the TravelGuide wiki!
 TravelGuide is a platform to help tourists avoid the problem of paying for unreasonably expensive guide tours by connecting them with locals who can  provide comprehensive tours around city’s biggest attractions in the tourist’s preferred language of communication.
  
 ## Audience: 
-This is where you explain what kind of people your app is targeting. What age range, interests, background, etc... characterize the users you expect? How much time and disposable income does this audience have? In what circumstances during the day will they use your app?
 
 <b>Targeted Audience</b><br>
 The app targets young travellers or tourists from middle-class who prefer not to spend exorbitant amount on guided-tours and instead plan to venture out on their own, just to realize that they do not know enough about the new city to explore all the attractions and mix in with the local culture.TravelGuide fills in the gap by providing affordable tours with locals who have been a part of the city's culture for a long time. These guides will know all the details about the city's most enjoyable destinations and can connect you with other people which will give you a better experience of the culture in there.
