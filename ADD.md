@@ -43,11 +43,10 @@ Realm (tentative) (Discuss) <br>
 4. Tours with a table view of tours. Each cell having a cover picture, tour guide picture, price, tour name, languages. <br>
 ⇒ Clicking on a tour cell <br>
 5.Tour page with cover photo, the profile picture, price, tour guide name, reviews and a basic description of the tour. <br>
-⇒ Press on Proceed <br> OR ⇒ Contact tour guide <br>
-6. Itinerary deciding page with preferred date and time of the tour.
-⇒Proceed with a form of payment <br>
-(first time users are asked to set up credit card info or activate Apple Pay)
-⇒ After payment
+⇒ Press on Proceed <br> OR <br> ⇒ Contact tour guide <br>
+6. Itinerary deciding page with preferred date and time of the tour.<br>
+⇒Proceed with a form of payment (first time users are asked to set up credit card info or activate Apple Pay)<br>
+⇒ After payment<br>
 7. Dashboard <br>
 8. Create tour page with cover picture, tour name, city, detailed description and contact info. <br>
 ⇒ Adding it to City specific tour page <br>
