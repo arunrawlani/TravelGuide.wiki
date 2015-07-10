@@ -21,38 +21,63 @@ Monitor Group found three distinct segments of Chinese tourists: business, leisu
 Once the user account is set up, the user lands on the main page with 2 tabs: DashBoard and Destination Tab. Dashboard has all the info about the tours that have taken or are going to take place. Destination has the cities listed. Clicking on a city takes to tours page. The ser selects his own tour depending on preferred language and suitable price and is taken to the specific tour page view.
 Tour page has a basic description about tourist guide and the description with pictures. The user can then proceed to pay through apple pay or credit card. The users is guided back to dashboard once this is done and waits for an approval from the guide before the transaction is done.
 
-<b>External Services and APIs:</b><br>
+Once a user selects a tour it appears on dashboard of both user and tour guide once the guide approves it. (check how this works)
+
+##Technical:
+
+### External Services
 Stripe (with Apple Pay and with ordinary credit/debit card)
 Parse
 Facebook
 AirBnB
 Google Maps (tentative)
 
-<b>Screens:</b><br> Describe each screen in your app and how you get from one to the other. Are there any screens you could remove from your MVP?
-1. SignUp View
-2. Login View
-⇒
-3. Home Screen with current cities in table view
-⇒(Clicking on a city)
-4. Tours with a table view of tours. Each cell having a cover picture, tour guide picture, price, tour name, languages.
-⇒ Clicking on a tour cell
-5.Tour page with cover photo, the profile picture, price, tour guide name, reviews and a basic description of the tour. 
-⇒ Press on Proceed OR ⇒ Contact tour guide
+### Screens
+1. SignUp View<br>
+⇒ <br>
+2. Login View <br>
+⇒ <br>
+3. Home Screen with current cities in table view <br>
+⇒ (Clicking on a city) <br>
+4. Tours with a table view of tours. Each cell having a cover picture, tour guide picture, price, tour name, languages. <br>
+⇒ Clicking on a tour cell <br>
+5.Tour page with cover photo, the profile picture, price, tour guide name, reviews and a basic description of the tour. <br>
+⇒ Press on Proceed <br> OR ⇒ Contact tour guide <br>
 6. Itinerary deciding page with preferred date and time of the tour.
-⇒Procced with a form of payment
+⇒Proceed with a form of payment <br>
 (first time users are asked to set up credit card info or activate Apple Pay)
 ⇒ After payment
-7. Dashboard
-8. Create tour page with cover picture, tour name, city, detailed description and contact info.
-⇒ Adding it to City specific tour page
-Returning to Dashboard
+7. Dashboard <br>
+8. Create tour page with cover picture, tour name, city, detailed description and contact info. <br>
+⇒ Adding it to City specific tour page <br>
+Returning to Dashboard <br>
 
-Once a user selects a tour it appears on dashboard of both user and tour guide once the guide approves it. (check how this works)
+### View/View Controllers/Classes: 
+TourTableViewCell, TourConfirmationTableViewCell, ErrorHandling, ParseLoginHelper, Dashboard View Controller, City View Controller, Tour View Controller, TourPageVC, ParseHelper, TourTableViewCell
 
-##Technical:
-### External Services
-### Screens
-### View/View Controllers/Classes
-### Data Models
+### Data Models:
+-User (Guide and Tourist should be the same?)
+-TourPost
+-Confirmation
 
 ##MVP Milestones:
+<b>Friday of Week 3: </b><br> 
+-Paper prototyping and implementing in Sketch (ask). 
+-Sending a Google questionnaire after prototype used by 10 users and note the changes that are asked for. 
+
+<b> Wednesday of Week 4:</b><br>
+-Start with City View Controller, then TourVC, Tour Page
+-Check if a cover photo and dp can be used by a test user using fb credentials 
+-Questioning other students at MakeSchool about how to tweak features that can make it more rewarding.
+
+<b> Monday of Week 5: </b><br> 
+-Setting up Payment System
+-Delegating requests cells to dashboard
+-Updating UI once the request is approved
+
+<b> Saturday of Week 5:</b> <br>
+-Add SignUp Screen
+-Add Login Screen
+-Fixing Any Existing Problems
+-Testing the working of the app with 30 users
+-Putting it up for beta testing
