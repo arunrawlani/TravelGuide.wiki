@@ -81,3 +81,4 @@ TourTableViewCell, TourConfirmationTableViewCell, ErrorHandling, ParseLoginHelpe
 -Fixing Any Existing Problems
 -Testing the working of the app with 30 users
 -Putting it up for beta testing
+
