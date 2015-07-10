@@ -26,11 +26,12 @@ Once a user selects a tour it appears on dashboard of both user and tour guide o
 ##Technical:
 
 ### External Services
-Stripe (with Apple Pay and with ordinary credit/debit card)
-Parse
-Facebook
-AirBnB
-Google Maps (tentative)
+Stripe (with Apple Pay and with ordinary credit/debit card) <br>
+Parse<br>
+Facebook<br>
+AirBnB<br>
+Google Maps (tentative)<br>
+Realm (tentative) (Discuss) <br> 
 
 ### Screens
 1. SignUp View<br>
