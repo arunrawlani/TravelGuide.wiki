@@ -82,3 +82,5 @@ TourTableViewCell, TourConfirmationTableViewCell, ErrorHandling, ParseLoginHelpe
 -Testing the working of the app with 30 users
 -Putting it up for beta testing
 
+Citations:
+User by Wilson Joseph from the Noun Project
